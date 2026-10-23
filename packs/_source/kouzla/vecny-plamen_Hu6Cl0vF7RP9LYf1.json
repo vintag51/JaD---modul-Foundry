@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Předmět navždy září plamenem, který nehřeje.</p><h3>Automatizace</h3><ul><li><strong>Seslat (věčný plamen na předmět):</strong> očarování předmětu; efekt: Věčný plamen.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#vecny-plamen\" target=\"_blank\">SRD Jeskyní a draků – Věčný plamen</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Předmět navždy září plamenem, který nehřeje.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Drží předmět s věčným plamenem.</li><li><strong>Seslat (věčný plamen na předmět):</strong> očarování předmětu; efekt: Věčný plamen.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#vecny-plamen\" target=\"_blank\">SRD Jeskyní a draků – Věčný plamen</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -90,7 +90,15 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "mGjF4d035590u5V0",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
         "range": {
           "override": false
         },
@@ -250,7 +258,7 @@
       "description": "<p>Účinek kouzla <em>Věčný plamen</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -337,7 +345,7 @@
       },
       "description": "<p>Účinek kouzla <em>Věčný plamen</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

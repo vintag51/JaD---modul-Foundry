@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Místo nebo předmět odpuzuje, nebo naopak přitahuje vybrané tvory.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Aura antipatie, Aura sympatie.</li><li><strong>Záchrana k ukončení účinku:</strong> Záchranný hod na Moudrost proti SO kouzla.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#antipatie-nebo-sympatie\" target=\"_blank\">SRD Jeskyní a draků – Antipatie nebo sympatie</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Místo nebo předmět odpuzuje, nebo naopak přitahuje vybrané tvory.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Aura antipatie, Aura sympatie, Antipatie.</li><li><strong>Záchrana k ukončení účinku:</strong> Záchranný hod na Moudrost proti SO kouzla.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#antipatie-nebo-sympatie\" target=\"_blank\">SRD Jeskyní a draků – Antipatie nebo sympatie</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -104,6 +104,13 @@
           {
             "_id": "lFjm3pDxzxo4U5Jm",
             "level": {}
+          },
+          {
+            "_id": "Cz824xQ2Z4BYuSa9",
+            "level": {
+              "min": null,
+              "max": null
+            }
           }
         ],
         "flags": {},
@@ -242,7 +249,7 @@
       "name": "Antipatie",
       "origin": "Compendium.jeskyne-a-draci.kouzla.Item.E4H2BcNkWEvSb4em",
       "duration": {
-        "value": null,
+        "value": 864000,
         "units": "seconds",
         "expiry": null,
         "expired": false

@@ -163,7 +163,7 @@
       },
       "disabled": false,
       "duration": {
-        "value": null,
+        "value": 3600,
         "units": "seconds",
         "expiry": null,
         "expired": false

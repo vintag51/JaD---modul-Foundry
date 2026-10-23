@@ -393,7 +393,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -401,7 +401,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -444,7 +444,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -452,7 +452,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -503,7 +503,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -511,7 +511,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -562,7 +562,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -570,7 +570,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -621,7 +621,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -629,7 +629,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -680,7 +680,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -688,7 +688,7 @@
       "description": "<p>Účinek kouzla <em>Sledování</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

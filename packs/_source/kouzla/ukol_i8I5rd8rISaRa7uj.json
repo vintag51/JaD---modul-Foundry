@@ -176,7 +176,7 @@
       "name": "Úkol",
       "origin": "Compendium.jeskyne-a-draci.kouzla.Item.i8I5rd8rISaRa7uj",
       "duration": {
-        "value": null,
+        "value": 2592000,
         "units": "seconds",
         "expiry": null,
         "expired": false

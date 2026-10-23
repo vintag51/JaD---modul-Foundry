@@ -257,7 +257,7 @@
       "description": "<p>Účinek kouzla <em>Zahalení</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

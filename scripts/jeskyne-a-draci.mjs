@@ -168,6 +168,11 @@ Hooks.once("ready", async () => {
     if ( game.settings.get(MODUL, "nosnostRadky") ) await zajistitRezimNalozeni();
     if ( game.modules.get("midi-qol")?.active ) ui.notifications.info(t("Midi.Aktivni"));
     try {
+      await opravitEfektyKouzel();
+    } catch(err) {
+      console.error(`${MODUL} | Oprava efektů kouzel selhala`, err);
+    }
+    try {
       await aktualizovatTruhly();
     } catch(err) {
       console.error(`${MODUL} | Aktualizace Alchymistické truhly selhala`, err);
@@ -176,6 +181,24 @@ Hooks.once("ready", async () => {
 
   if ( game.settings.get(MODUL, "registrovatSeznamy") ) await registrovatSeznamy();
 });
+
+/**
+ * Kouzla JaD ze starších verzí mohla mít efekty označené jako „přenosné“ (transfer) – pak platily
+ * trvale na sesilatele (např. Pavoučí šplh dával šplhání bez seslání). Přepne je na efekty pro cíl.
+ */
+async function opravitEfektyKouzel() {
+  let pocet = 0;
+  for ( const actor of game.actors ) {
+    for ( const item of actor.items ) {
+      if ( (item.type !== "spell") || !item.getFlag(MODUL, "kotva") ) continue;
+      const zmeny = item.effects.filter(e => e.transfer).map(e => ({ _id: e.id, transfer: false }));
+      if ( !zmeny.length ) continue;
+      await item.updateEmbeddedDocuments("ActiveEffect", zmeny);
+      pocet++;
+    }
+  }
+  if ( pocet ) console.log(`${MODUL} | Opraveny efekty u ${pocet} kouzel na postavách.`);
+}
 
 /**
  * Postavám s Alchymistickou truhlou ze starší verze modulu doplní nové aktivity (všechny výrobky)

@@ -5,7 +5,7 @@
   "img": "icons/weapons/daggers/dagger-glowing-white.webp",
   "system": {
     "description": {
-      "value": "<p>V ruce ti vzplane ohnivá čepel, se kterou útočíš.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> očarování předmětu; efekt: Ohnivá čepel (podle Stupně).</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#ohniva-cepel\" target=\"_blank\">SRD Jeskyní a draků – Ohnivá čepel</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>V ruce ti vzplane ohnivá čepel, se kterou útočíš.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> očarování předmětu; efekt: Ohnivá čepel (podle Stupně).</li><li><strong>Přivolat plamennou čepel do ruky:</strong> efekt: Ohnivá čepel (podle Stupně).</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#ohniva-cepel\" target=\"_blank\">SRD Jeskyní a draků – Ohnivá čepel</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -91,7 +91,36 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "vULxJuCFS32tApK7",
+            "level": {
+              "min": 2,
+              "max": 3
+            }
+          },
+          {
+            "_id": "tpXf44S04mFJMol7",
+            "level": {
+              "min": 4,
+              "max": 5
+            }
+          },
+          {
+            "_id": "BUBEz95PSksSQbVs",
+            "level": {
+              "min": 6,
+              "max": 7
+            }
+          },
+          {
+            "_id": "9TTHVfcjufZowUOr",
+            "level": {
+              "min": 8,
+              "max": 9
+            }
+          }
+        ],
         "flags": {},
         "range": {
           "units": "self",
@@ -299,7 +328,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -307,7 +336,7 @@
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -352,14 +381,14 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -403,14 +432,14 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -455,14 +484,14 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -507,14 +536,14 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -558,7 +587,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -566,7 +595,7 @@
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -610,7 +639,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -618,7 +647,7 @@
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -662,7 +691,7 @@
       },
       "start": null,
       "duration": {
-        "value": null,
+        "value": 600,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -670,7 +699,7 @@
       "description": "<p>Účinek kouzla <em>Ohnivá čepel</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

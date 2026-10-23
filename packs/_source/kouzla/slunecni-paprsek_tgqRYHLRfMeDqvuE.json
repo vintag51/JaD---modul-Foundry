@@ -312,7 +312,7 @@
       },
       "description": "<p>Účinek kouzla <em>Sluneční paprsek</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

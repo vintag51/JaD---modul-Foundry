@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Sedm duhových paprsků s rozdílnými účinky.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> Záchranný hod na Obratnost proti SO kouzla.</li><li><strong>1. Červený paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Ohnivý zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>2. Oranžový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Kyselinový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>3. Žlutý paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Bleskový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>4. Zelený paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Jedový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>5. Modrý paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Chladný zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>6. Indigový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; efekt: Neúspěšná záchrana proti zkamenění, Úspěšná záchrana proti zkamenění.</li><li><strong>7. Fialový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; efekt: Fialová slepota.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#spektralni-sprska\" target=\"_blank\">SRD Jeskyní a draků – Spektrální sprška</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Sedm duhových paprsků s rozdílnými účinky.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> Záchranný hod na Obratnost proti SO kouzla; efekt: Duhová sprška (indigová), Duhová sprška (fialová).</li><li><strong>1. Červený paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Ohnivý zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>2. Oranžový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Kyselinový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>3. Žlutý paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Bleskový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>4. Zelený paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Jedový zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>5. Modrý paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; Chladný zásah za 10k6 Bodů výdrže; při úspěchu poloviční Zásah.</li><li><strong>6. Indigový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; efekt: Neúspěšná záchrana proti zkamenění, Úspěšná záchrana proti zkamenění.</li><li><strong>7. Fialový paprsek:</strong> Záchranný hod na Obratnost proti SO kouzla; efekt: Fialová slepota.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#spektralni-sprska\" target=\"_blank\">SRD Jeskyní a draků – Spektrální sprška</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -89,7 +89,22 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "6bNxvdxYMSZK9N0A",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          },
+          {
+            "_id": "Y5OA9lzI3tMHA3KF",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
         "range": {
           "override": false
         },

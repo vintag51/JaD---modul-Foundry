@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Vytvoříš kouli jasného denního světla.</p><h3>Automatizace</h3><ul><li><strong>Seslat (denní světlo na předmět):</strong> očarování předmětu; efekt: Denní světlo.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#denni-svetlo\" target=\"_blank\">SRD Jeskyní a draků – Denní světlo</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Vytvoříš kouli jasného denního světla.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Drží předmět s denním světlem.</li><li><strong>Seslat (denní světlo na předmět):</strong> očarování předmětu; efekt: Denní světlo.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#denni-svetlo\" target=\"_blank\">SRD Jeskyní a draků – Denní světlo</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -90,7 +90,15 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "9QQoXFhnT4bcSEVM",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
         "range": {
           "override": false
         },
@@ -255,7 +263,7 @@
       "description": "<p>Účinek kouzla <em>Denní světlo</em>. Podrobnosti v popisu kouzla.</p>",
       "origin": null,
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,
@@ -321,14 +329,14 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 3600,
         "units": "seconds",
         "expiry": null,
         "expired": false
       },
       "description": "<p>Účinek kouzla <em>Denní světlo</em>. Podrobnosti v popisu kouzla.</p>",
       "tint": "#ffffff",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "showIcon": 1,
       "folder": null,

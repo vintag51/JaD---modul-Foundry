@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Tvorové mají výhodu v záchranách proti Moudrosti a smrti a léčení na ně působí naplno.</p><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#majak-nadeje\" target=\"_blank\">SRD Jeskyní a draků – Maják naděje</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Tvorové mají výhodu v záchranách proti Moudrosti a smrti a léčení na ně působí naplno.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Plný naděje.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#majak-nadeje\" target=\"_blank\">SRD Jeskyní a draků – Maják naděje</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -91,7 +91,15 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "rTmKyD87PuzUBGpJ",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
         "range": {
           "override": false,
           "units": "self"

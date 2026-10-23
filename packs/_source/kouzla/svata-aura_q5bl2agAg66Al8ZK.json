@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Spojenci září, mají výhodu v záchranách a útoky proti nim nevýhodu.</p><h3>Automatizace</h3><ul><li><strong>Oslepující světlo:</strong> Záchranný hod na Odolnost proti SO kouzla; efekt: Oslepený svatou aurou.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#svata-aura\" target=\"_blank\">SRD Jeskyní a draků – Svatá aura</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Spojenci září, mají výhodu v záchranách a útoky proti nim nevýhodu.</p><h3>Automatizace</h3><ul><li><strong>Seslat:</strong> efekt: Ozářený svatou aurou.</li><li><strong>Oslepující světlo:</strong> Záchranný hod na Odolnost proti SO kouzla; efekt: Oslepený svatou aurou.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#svata-aura\" target=\"_blank\">SRD Jeskyní a draků – Svatá aura</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -91,7 +91,15 @@
           "concentration": false,
           "override": false
         },
-        "effects": [],
+        "effects": [
+          {
+            "_id": "vtInaQPPgrwFw8iq",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
         "range": {
           "override": false
         },
@@ -303,7 +311,7 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -347,7 +355,7 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false

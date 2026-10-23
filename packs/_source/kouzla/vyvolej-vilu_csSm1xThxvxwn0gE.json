@@ -7,7 +7,7 @@
   "type": "spell",
   "system": {
     "description": {
-      "value": "<p>Přivoláš vílu nebo vílí zvíře.</p><h3>Automatizace</h3><ul><li><strong>Přivolat vílu:</strong> přivolání tvora (karta tvora se vytvoří automaticky).</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#vyvolej-vilu\" target=\"_blank\">SRD Jeskyní a draků – Vyvolej Vílu</a> (Kapitola 10 – Magie).</p>",
+      "value": "<p>Přivoláš vílu nebo vílí zvíře.</p><h3>Automatizace</h3><ul><li><strong>Přivolat vílu:</strong> přivolání tvora (karta tvora se vytvoří automaticky); efekt: Ovládaná víla.</li></ul><p><strong>Plné znění:</strong> <a href=\"https://dnd5esrd.d20.cz/jeskyne-a-draci/10-magie.html#vyvolej-vilu\" target=\"_blank\">SRD Jeskyní a draků – Vyvolej Vílu</a> (Kapitola 10 – Magie).</p>",
       "chat": ""
     },
     "source": {
@@ -164,7 +164,15 @@
           }
         },
         "tempHP": "",
-        "effects": []
+        "effects": [
+          {
+            "_id": "2k0c8R6S9F6lQIpH",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ]
       }
     },
     "identifier": "conjure-fey"

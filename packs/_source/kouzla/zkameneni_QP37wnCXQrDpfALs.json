@@ -275,7 +275,7 @@
       "name": "Zkamenění",
       "origin": "Compendium.jeskyne-a-draci.kouzla.Item.QP37wnCXQrDpfALs",
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -330,7 +330,7 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -374,7 +374,7 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false
@@ -418,7 +418,7 @@
       "disabled": false,
       "start": null,
       "duration": {
-        "value": null,
+        "value": 60,
         "units": "seconds",
         "expiry": null,
         "expired": false

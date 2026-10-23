@@ -2,6 +2,7 @@
 
 ## 0.8.1
 
+- Oprava kouzel s efekty (Pavoučí šplh, Tma, Věčný plamen, Denní světlo, Sluneční paprsek, Ohnivá čepel, Výřečnost a další): efekt už neplatí trvale na sesilatele, ale po seslání se nabídne tlačítkem k použití na cíl. Kouzla u hotových postav se opraví sama při spuštění světa.
 - Oprava aktualizace Alchymistické truhly u hotových postav: schopnost se nahradí čerstvou kopií z kompendia se všemi výrobky (spotřebovaná Použití zůstanou).
 
 ## 0.8.0 – povolání a deník

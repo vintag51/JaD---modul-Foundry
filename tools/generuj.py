@@ -314,6 +314,24 @@ def main():
                 if c.get("key") == "system.description.value" and "<p>" in str(c.get("value")):
                     c["value"] = f"{{}} <p><strong>{html.escape(cz)}.</strong> {html.escape(shrnuti.get(ident, ''))}</p>"
 
+        # Efekty kouzel nesmí být „přenosné“ (transfer) – jinak by platily trvale na sesilatele už jen tím,
+        # že kouzlo zná. Nepropojené efekty připojíme k první aktivitě, aby šly použít tlačítkem na cíl.
+        akt_list = list(sy["activities"].values())
+        propojene = {x["_id"] for a in akt_list for x in a.get("effects", [])}
+        sekundy = {"round": 6, "minute": 60, "hour": 3600, "day": 86400}
+        for e in k.get("effects", []):
+            if e.get("transfer"):
+                e["transfer"] = False
+            dur = sy.get("duration") or {}
+            if (e.get("duration") or {}).get("value") is None and dur.get("units") in sekundy and str(dur.get("value", "")).isdigit():
+                e["duration"] = {**(e.get("duration") or {}), "value": int(dur["value"]) * sekundy[dur["units"]],
+                                 "units": "seconds"}
+            if e["_id"] not in propojene and akt_list:
+                m = re.search(r": (\d)\. Stupeň$", e["name"])
+                uroven = {"min": int(m.group(1)), "max": int(m.group(1)) + 1} if m else {"min": None, "max": None}
+                akt_list[0].setdefault("effects", []).append({"_id": e["_id"], "level": uroven})
+                propojene.add(e["_id"])
+
         k = nahrad_retezce(k, podminky)
         sy = k["system"]
         preved_dosah(sy.get("range"), args.jednotky)
