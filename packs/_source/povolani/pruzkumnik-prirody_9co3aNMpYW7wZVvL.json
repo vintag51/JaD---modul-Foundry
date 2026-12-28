@@ -1,0 +1,60 @@
+{
+  "_id": "9co3aNMpYW7wZVvL",
+  "name": "Průzkumník přírody",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+  "folder": "yJTacDZ0cYrnB4G3",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Vybereš si oblíbený terén (další na 6. a 10. Úrovni). Při Ověření inteligence a moudrosti, které se ho týká, máš u Dovedností se Zdatností dvojnásobný Zdatnostní bonus. Když v něm cestuješ aspoň hodinu:</p><ul><li>Těžký terén nezpomaluje cestu družiny.</li><li>Družina se neztratí, leda magií.</li><li>Zůstáváš ve střehu, i když při cestě stopuješ, hledáš cestu či potravu.</li><li>Sám se můžeš plížit běžným tempem.</li><li>Najdeš dvakrát víc potravy.</li><li>Ze stop poznáš přesný počet tvorů, jejich velikost a před jakou dobou prošli.</li></ul><p><em>Úroveň: 1., 6., 10.</em></p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/hranicar.html\" target=\"_blank\">český SRD na d20.cz</a>. Mechanika podle SRD 5.1 (Wizards of the Coast, CC-BY-4.0).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "SRD 5.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Hraničář 1",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "prerequisites": {
+      "level": null
+    },
+    "identifier": "pruzkumnik-prirody",
+    "advancement": {}
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!9co3aNMpYW7wZVvL"
+}

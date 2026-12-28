@@ -12,7 +12,7 @@ Neoficiální komunitní modul, který do **Foundry VTT** se systémem **D&D 5e 
 
 - **Kouzla** – všech 342 kouzel ze seznamu JaD včetně 23 původních kouzel JaD. Útoky, záchrany, zásahy, léčení, šablony oblastí a efekty fungují automaticky. Seznamy kouzel povolání se objeví ve výběru kouzel při postupu na Úroveň.
 - **Rasy** – 14 ras a rodů (lidské rody, elfové, trpaslíci, půlčík, půlork, gnóm, drakorozený, tiefling) s vlastnostmi, rychlostí a viděním ve tmě v sázích, jazyky a rasovými schopnostmi.
-- **Povolání** – všech 11 povolání JaD včetně **Alchymisty** a **Lovce netvorů**, 41 oborů a postup až do 20. Úrovně se všemi schopnostmi.
+- **Povolání** – všech 11 povolání JaD včetně **Alchymisty** a **Lovce netvorů**, 41 oborů a postup až do 20. Úrovně se všemi schopnostmi. Navíc **Hraničář** z 5E (obor Lovec), se kterým JaD počítá, ale v základní příručce ho nemá.
 - **Zázemí a odbornosti** – 16 zázemí a 10 odborností.
 - **Předměty** – zbraně, zbroje, výbava, pomůcky, balíčky vybavení a přes 300 kouzelných předmětů. Ceny ve zlaťácích, stříbrňácích a měďácích.
 - **Počáteční vybavení** – při tvorbě postavy si vybereš výbavu podle knihy, nebo si vezmeš zlaťáky.

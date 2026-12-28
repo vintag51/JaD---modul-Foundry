@@ -1,0 +1,114 @@
+# Hraničář (Ranger) – není v základní příručce JaD, ale JaD s ním jako s povoláním 5E počítá.
+# Mechanika: SRD 5.1 (CC-BY-4.0). Názvy schopností: český SRD na d20.cz. Popisy jsou vlastní shrnutí.
+# Seznam kouzel povolání (39) je v data/jad-kouzla.yml (povolání „ranger“).
+identifikator: ranger
+nazev: Hraničář
+zdroj: srd51
+ikona: icons/weapons/bows/shortbow-recurve-yellow.webp
+popis: Lovec a stopař z okraje civilizace, který proti hrozbám divočiny spojuje bojový výcvik s přírodní magií. V základní příručce JaD není, pravidla ho ale jako povolání z 5E umožňují použít.
+kostka: d10
+zachrany: [str, dex]
+zbroje: [armor:lgt, armor:med, armor:shl]
+zbrane: [weapon:sim, weapon:mar]
+dovednosti: {pocet: 3, vicepovolani: 1, z: [ath, ste, sur, ani, inv, nat, ins, prc]}
+asi: [4, 8, 12, 16, 19]
+hlavni: [dex, wis]
+kouzleni: {progrese: half, vlastnost: wis}
+obor: {nazev: Hraničářský archetyp, uroven: 3}
+zdatnosti_urovne:
+  - {nazev: Jazyk úhlavního nepřítele, urovne: [1, 6, 14], pocet: 1, z: ["languages:*"]}
+volby:
+  - {nazev: Úhlavní nepřítel, typ: feat, pocty: {1: 1, 6: 1, 14: 1}, z: [un-besi, un-draci, un-elementalove, un-humanoidi, un-nebestane, un-nemrtvi, un-obludy, un-obri, un-rostliny, un-slizy, un-vily, un-vytvory, un-zrudy, un-zvirata]}
+  - {nazev: Oblíbený terén, typ: feat, pocty: {1: 1, 6: 1, 10: 1}, z: [ot-arktida, ot-bazina, ot-hory, ot-hvozd, ot-plane, ot-pobrezi, ot-podzemi, ot-poust]}
+  - {nazev: Bojový styl, typ: feat, pocty: {2: 1}, z: [styl-dve-zbrane, styl-obrana, styl-strelba, styl-serm]}
+
+schopnosti:
+  - {k: uhlavni-nepritel, n: Úhlavní nepřítel, u: [1, 6, 14], d: "Vybereš si druh tvorů, na který ses zaměřil (další na 6. a 14. Úrovni). Máš Výhodu na Přežití při jeho stopování a na Ověření inteligence, když si o něm vybavuješ znalosti. S každým druhem se naučíš i jeden jazyk, kterým mluví, pokud nějaký má."}
+  - k: pruzkumnik-prirody
+    n: Průzkumník přírody
+    u: [1, 6, 10]
+    d: "Vybereš si oblíbený terén (další na 6. a 10. Úrovni). Při Ověření inteligence a moudrosti, které se ho týká, máš u Dovedností se Zdatností dvojnásobný Zdatnostní bonus. Když v něm cestuješ aspoň hodinu:"
+    seznam: ["Těžký terén nezpomaluje cestu družiny.", "Družina se neztratí, leda magií.", "Zůstáváš ve střehu, i když při cestě stopuješ, hledáš cestu či potravu.", "Sám se můžeš plížit běžným tempem.", "Najdeš dvakrát víc potravy.", "Ze stop poznáš přesný počet tvorů, jejich velikost a před jakou dobou prošli."]
+  - {k: bojovy-styl, n: Bojový styl, u: [2], d: Osvojíš si jeden bojový styl (vybereš ho při postupu na Úroveň).}
+  - {k: styl-dve-zbrane, n: "Bojový styl: Boj dvěma zbraněmi", d: K Zásahu útoku druhou zbraní si přičítáš Opravu vlastnosti.}
+  - {k: styl-obrana, n: "Bojový styl: Obrana", d: Ve zbroji máš +1 k OČ., pas: [[system.attributes.ac.bonus, "+1", add]]}
+  - {k: styl-strelba, n: "Bojový styl: Střelba", d: K útokům střelnou zbraní máš +2., pas: [[system.bonuses.rwak.attack, "+2", add]]}
+  - {k: styl-serm, n: "Bojový styl: Šerm", d: Se zbraní na blízko v jedné ruce a bez další zbraně máš +2 k Zásahu., pas: [[system.bonuses.mwak.damage, "+2", add]]}
+  - {k: sesilani-kouzel, n: Sesílání kouzel, u: [2], d: "Sesíláš Hraničářská kouzla s Moudrostí jako sesílací vlastností. Kouzla znáš, nepřipravuješ si je: na 2. Úrovni dvě, na 3. tři a pak na každé liché Úrovni o jedno víc. Při postupu na Úroveň můžeš jedno známé kouzlo vyměnit. Pozice obnovíš Dlouhým odpočinkem."}
+  - k: praveka-ostrazitost
+    n: Pravěká ostražitost
+    u: [3]
+    d: "Akcí a Pozicí kouzel vycítíš, zda jsou do 1 míle (v oblíbeném terénu do 6 mil) zrůdy, nebešťané, draci, elementálové, víly, běsi nebo nemrtví. Trvá 1 minutu za každý Stupeň Pozice; počet ani polohu nezjistíš."
+    akt: [{n: Vycítit tvory, t: action, pozice: 1, dosah: 1, jednotky: mi}]
+  - {k: utok-navic, n: Útok navíc, u: [5], d: V akci Útok zaútočíš dvakrát.}
+  - {k: chuze-krajem, n: Chůze krajem, u: [8], d: Nemagický těžký terén tě nezpomaluje a nemagickými rostlinami projdeš bez zpomalení i bez zranění od trnů. Proti rostlinám, kterým magie dala bránit v pohybu (třeba Zapletením), máš na Záchranné hody Výhodu.}
+  - k: schovani-pred-zraky
+    n: Schování se přímo před zraky
+    u: [10]
+    d: Za minutu se zamaskuješ blátem, rostlinami či sazemi. Dokud se tiskneš k dost velkému pevnému povrchu, nehýbeš se a nic neděláš, máš +10 k Nenápadnosti. Po pohybu, Akci nebo Reakci se musíš maskovat znovu.
+    akt: [{n: Zamaskovat se, t: minute, ef: [0]}]
+    ef: [{n: Zamaskovaný, z: [[system.skills.ste.bonuses.check, "+10", add]]}]
+  - {k: zmizeni, n: Zmizení, u: [14], d: Bonusovou akcí se můžeš Schovat a nemagicky tě nelze vystopovat, pokud sám nechceš zanechat stopu., akt: [{n: Schovat se, t: bonus}]}
+  - {k: zvireci-smysly, n: Zvířecí smysly, u: [18], d: "Na útok proti tvorovi, kterého nevidíš, nemáš kvůli tomu Nevýhodu. Víš o poloze neviditelných tvorů do 6 sáhů, pokud se před tebou neschovali a nejsi Oslepený ani Ohlušený."}
+  - k: zabijak-nepratel
+    n: Zabiják nepřátel
+    u: [20]
+    d: Jednou v každém svém tahu přičteš Opravu moudrosti k hodu na útok nebo na Zásah proti úhlavnímu nepříteli. Rozhodneš se před hodem i po něm, ale dřív, než se projeví výsledek.
+    akt:
+      - {n: Přičíst k Zásahu, t: special, typ: damage, dmg: ["@abilities.wis.mod", ""]}
+      - {n: Přičíst k útoku, t: special, hod: "@abilities.wis.mod"}
+  # Úhlavní nepřátelé
+  - {k: un-besi, n: "Úhlavní nepřítel: Běsi", d: Tvým úhlavním nepřítelem jsou běsi.}
+  - {k: un-draci, n: "Úhlavní nepřítel: Draci", d: Tvým úhlavním nepřítelem jsou draci.}
+  - {k: un-elementalove, n: "Úhlavní nepřítel: Elementálové", d: Tvým úhlavním nepřítelem jsou elementálové.}
+  - {k: un-humanoidi, n: "Úhlavní nepřítel: Humanoidi (dvě rasy)", d: Tvým úhlavním nepřítelem jsou dvě humanoidní rasy dle tvé volby (třeba gnollové a orkové). Zapiš si je sem do popisu.}
+  - {k: un-nebestane, n: "Úhlavní nepřítel: Nebešťané", d: Tvým úhlavním nepřítelem jsou nebešťané.}
+  - {k: un-nemrtvi, n: "Úhlavní nepřítel: Nemrtví", d: Tvým úhlavním nepřítelem jsou nemrtví.}
+  - {k: un-obludy, n: "Úhlavní nepřítel: Obludy", d: Tvým úhlavním nepřítelem jsou obludy.}
+  - {k: un-obri, n: "Úhlavní nepřítel: Obři", d: Tvým úhlavním nepřítelem jsou obři.}
+  - {k: un-rostliny, n: "Úhlavní nepřítel: Rostliny", d: Tvým úhlavním nepřítelem jsou rostliny.}
+  - {k: un-slizy, n: "Úhlavní nepřítel: Slizy", d: Tvým úhlavním nepřítelem jsou slizy.}
+  - {k: un-vily, n: "Úhlavní nepřítel: Víly", d: Tvým úhlavním nepřítelem jsou víly.}
+  - {k: un-vytvory, n: "Úhlavní nepřítel: Výtvory", d: Tvým úhlavním nepřítelem jsou výtvory.}
+  - {k: un-zrudy, n: "Úhlavní nepřítel: Zrůdy", d: Tvým úhlavním nepřítelem jsou zrůdy.}
+  - {k: un-zvirata, n: "Úhlavní nepřítel: Zvířata", d: Tvým úhlavním nepřítelem jsou zvířata.}
+  # Oblíbené terény (názvy podle Tabulky krajiny JaD)
+  - {k: ot-arktida, n: "Oblíbený terén: Arktida", d: Tvým oblíbeným terénem je arktida.}
+  - {k: ot-bazina, n: "Oblíbený terén: Bažina", d: Tvým oblíbeným terénem je bažina.}
+  - {k: ot-hory, n: "Oblíbený terén: Hory", d: Tvým oblíbeným terénem jsou hory.}
+  - {k: ot-hvozd, n: "Oblíbený terén: Hvozd", d: Tvým oblíbeným terénem je hvozd.}
+  - {k: ot-plane, n: "Oblíbený terén: Pláně", d: Tvým oblíbeným terénem jsou pláně.}
+  - {k: ot-pobrezi, n: "Oblíbený terén: Pobřeží", d: Tvým oblíbeným terénem je pobřeží.}
+  - {k: ot-podzemi, n: "Oblíbený terén: Podzemí", d: Tvým oblíbeným terénem je podzemí.}
+  - {k: ot-poust, n: "Oblíbený terén: Poušť", d: Tvým oblíbeným terénem je poušť.}
+
+obory:
+  lovec:
+    nazev: Lovec
+    popis: Hraničář, který stojí mezi civilizací a hrůzami divočiny a cvičí se v boji s jejími hrozbami – od zlobrů a orčích hord po obry a draky.
+    volby:
+      - {nazev: Lovcovo zaměření, typ: feat, pocty: {3: 1}, z: [nicitel-hord, zabijak-obru, zabijak-velikanu]}
+      - {nazev: Obranná taktika, typ: feat, pocty: {7: 1}, z: [obrana-pred-vicenasobnymi-utoky, unik-pred-hordou, zelezne-nervy]}
+      - {nazev: Vícenásobný útok, typ: feat, pocty: {11: 1}, z: [salva, virivy-utok]}
+      - {nazev: Mimořádná lovcova obrana, typ: feat, pocty: {15: 1}, z: [neuveritelne-uhybani, proti-proudu, vyvaznuti]}
+    schopnosti:
+      # „Hunter's Prey“ se nejmenuje Lovcova kořist, protože tak se v JaD jmenuje kouzlo Hunter's Mark.
+      - {k: lovcovo-zamereni, n: Lovcovo zaměření, u: [3], d: "Zvolíš si jednu schopnost: Ničitel hord, Zabiják obrů, nebo Zabiják velikánů."}
+      - {k: nicitel-hord, n: Ničitel hord, d: Jednou v každém svém tahu můžeš při útoku zbraní zaútočit touž zbraní ještě na jiného tvora do 1 sáhu od původního cíle a v dosahu zbraně., akt: [{n: Útok na druhého tvora, t: special}]}
+      - {k: zabijak-obru, n: Zabiják obrů, d: "Když na tebe Velký nebo větší tvor do 1 sáhu zaútočí (ať zasáhne, či mine), můžeš na něj hned po jeho útoku reakcí zaútočit, pokud ho vidíš.", akt: [{n: Protiútok, t: reaction, dosah: 1}]}
+      - {k: zabijak-velikanu, n: Zabiják velikánů, d: Jednou za tah způsobíš zbraní o 1k8 vyšší Zásah tvorovi, který nemá plný počet Bodů výdrže., akt: [{n: Zabiják velikánů, t: special, typ: damage, dmg: ["1d8", ""], podminka: Cíl nemá plný počet Bodů výdrže}]}
+      - {k: obranna-taktika, n: Obranná taktika, u: [7], d: "Zvolíš si jednu schopnost: Obrana před vícenásobnými útoky, Únik před hordou, nebo Železné nervy."}
+      - k: obrana-pred-vicenasobnymi-utoky
+        n: Obrana před vícenásobnými útoky
+        d: Když tě tvor zasáhne útokem, máš do konce tahu +4 k OČ proti jeho dalším útokům.
+        akt: [{n: Zvýšit OČ, t: special, ef: [0]}]
+        ef: [{n: Obrana před vícenásobnými útoky, kola: 1, z: [[system.attributes.ac.bonus, "+4", add]]}]
+      - {k: unik-pred-hordou, n: Únik před hordou, d: Příležitostné útoky proti tobě mají Nevýhodu.}
+      - {k: zelezne-nervy, n: Železné nervy, d: Máš Výhodu na Záchranné hody proti Vystrašení.}
+      - {k: vicenasobny-utok, n: Vícenásobný útok, u: [11], d: "Zvolíš si jednu schopnost: Salva, nebo Vířivý útok."}
+      - {k: salva, n: Salva, d: Akcí vystřelíš na libovolný počet tvorů do 2 sáhů od bodu v dostřelu zbraně. Na každého házíš útok zvlášť a potřebuješ pro něj střelivo., akt: [{n: Salva, t: action, sablona: {typ: radius, velikost: 2}}]}
+      - {k: virivy-utok, n: Vířivý útok, d: "Akcí zaútočíš na blízko na libovolný počet tvorů do 1 sáhu, na každého zvláštním hodem.", akt: [{n: Vířivý útok, t: action}]}
+      - {k: mimoradna-lovcova-obrana, n: Mimořádná lovcova obrana, u: [15], d: "Zvolíš si jednu schopnost: Neuvěřitelné uhýbání, Proti proudu, nebo Vyváznutí."}
+      - {k: neuveritelne-uhybani, n: Neuvěřitelné uhýbání, d: "Když tě zasáhne útočník, kterého vidíš, můžeš reakcí snížit Zásah na polovinu.", akt: [{n: Uhnout, t: reaction}]}
+      - {k: proti-proudu, n: Proti proudu, d: "Když tě nepřátelský tvor mine útokem na blízko, můžeš ho reakcí přinutit, aby týž útok zopakoval proti jinému tvorovi dle tvé volby (ne proti sobě).", akt: [{n: Přesměrovat útok, t: reaction}]}
+      - {k: vyvaznuti, n: Vyváznutí, d: Při efektu se Záchranou na Obratnost za poloviční Zásah neutrpíš při úspěchu nic a při neúspěchu jen polovinu.}

@@ -1,5 +1,13 @@
 # Změny
 
+## 0.9.0 – Hraničář
+
+- **Nové povolání Hraničář** (Ranger z 5E) s oborem **Lovec** a postupem do 20. Úrovně. V základní příručce JaD není, mechanika je proto podle SRD 5.1.
+- **Kouzla Hraničáře** – 39 kouzel z kompendia JaD včetně Bájného lučištníka a Kořenů omotání se nabízí při postupu na Úroveň; jedno známé kouzlo jde při každém postupu vyměnit.
+- **Úhlavní nepřítel a Oblíbený terén** se vybírají při postupu a zůstanou na postavě jako schopnosti; jazyk nepřítele se nabídne také.
+- **Pravěká ostražitost** spotřebuje Pozici kouzel, maskování a obrana před vícenásobnými útoky mají efekty.
+- Počáteční vybavení Hraničáře.
+
 ## 0.8.1
 
 - Oprava kouzel s efekty (Pavoučí šplh, Tma, Věčný plamen, Denní světlo, Sluneční paprsek, Ohnivá čepel, Výřečnost a další): efekt už neplatí trvale na sesilatele, ale po seslání se nabídne tlačítkem k použití na cíl. Kouzla u hotových postav se opraví sama při spuštění světa.

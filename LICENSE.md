@@ -15,6 +15,8 @@ Podmínky licence: <https://www.mytago.cz/blog/jad-komunitni-tvorba>
 
 Tato práce obsahuje materiál převzatý ze System Reference Document 5.1 („SRD 5.1“) od Wizards of the Coast LLC, dostupného na <https://dnd.wizards.com/resources/systems-reference-document>. SRD 5.1 je licencováno pod Creative Commons Attribution 4.0 International, <https://creativecommons.org/licenses/by/4.0/legalcode>.
 
+Ze SRD 5.1 vychází také povolání Hraničář s oborem Lovec (přeloženo a zkráceno vlastními slovy, vzdálenosti převedeny na sáhy).
+
 Strukturovaná data automatizace (aktivity, efekty) vycházejí z kompendia systému [dnd5e pro Foundry VTT](https://github.com/foundryvtt/dnd5e); software systému je šířen pod licencí MIT.
 
 ## Tento modul

@@ -17,6 +17,19 @@ from generuj_rasy import adv_asi, adv_grant, adv_trait, spell_cfg  # noqa: E402
 PACK = "povolani"
 SRD = "https://dnd5esrd.d20.cz/jeskyne-a-draci/4-povolani.html"
 LICENCE = "Licence JaD pro třetí strany"
+# Zdroje textů: povolání mimo příručku JaD (v yml „zdroj: srd51“) odkazují na SRD 5.1.
+ZDROJE = {
+    "jad": {"odkaz": SRD, "text": "SRD Jeskyní a draků – Povolání", "book": "Jeskyně a draci", "license": LICENCE},
+    "srd51": {"odkaz": "https://dnd5esrd.d20.cz/soupis/hranicar.html", "text": "český SRD na d20.cz", "book": "SRD 5.1",
+              "license": "CC-BY-4.0", "dodatek": " Mechanika podle SRD 5.1 (Wizards of the Coast, CC-BY-4.0)."},
+    "phb": {"odkaz": "https://dnd5esrd.d20.cz/soupis/druid.html", "text": "český SRD na d20.cz", "book": "Příručka hráče (5E)",
+            "license": "", "dodatek": " Obor z Příručky hráče 5E; vlastní shrnutí."},
+}
+zdroj = ZDROJE["jad"]  # nastavuje main() pro každé povolání
+
+
+def zdroj_polozky():
+    return {"custom": "", "book": zdroj["book"], "page": "", "license": zdroj["license"], "rules": "2014"}
 SKILL = {k: k for k in ["acr", "ani", "arc", "ath", "dec", "his", "ins", "itm", "inv", "med", "nat", "prc", "prf",
                         "per", "rel", "slt", "ste", "sur"]}
 IKONY = {"class": "icons/sundries/books/book-red-exclamation.webp", "subclass": "icons/sundries/books/book-symbol-triangle-silver-blue.webp",
@@ -74,16 +87,23 @@ def aktivita(seed, a, idx, ma_pouziti, efekty_id):
            "description": {"chatFlavor": ""},
            "duration": {"concentration": False, "value": "", "units": "inst", "special": "", "override": False},
            "effects": [{"_id": efekty_id[i], "level": {"min": None, "max": None}} for i in a.get("ef", [])],
-           "range": {"units": "sah" if a.get("dosah") else "", "value": str(a.get("dosah", "")), "special": "", "override": False},
+           "range": {"units": a.get("jednotky", "sah") if a.get("dosah") else "", "value": str(a.get("dosah", "")), "special": "", "override": False},
            "target": {"template": {"count": "", "contiguous": False, "type": "", "size": "", "width": "", "height": "", "units": ""},
                       "affects": {"count": "", "type": "", "choice": False, "special": ""}, "prompt": True, "override": False},
            "uses": {"spent": 0, "recovery": [], "max": ""},
            "visibility": {"level": {"min": None, "max": None}}}
     if a.get("spotreba"):  # vlastní spotřeba, např. [[activityUses, 1], [itemUses, -1]]
-        akt["consumption"]["targets"] = [{"type": t, "value": str(v), "target": "", "scaling": {}} for t, v in a["spotreba"]]
+        akt["consumption"]["targets"] = [{"type": t, "value": str(v), "target": (cil or [""])[0], "scaling": {}}
+                                         for t, v, *cil in a["spotreba"]]
+    if a.get("pozice"):  # spotřebuje Pozici kouzel daného nebo vyššího Stupně
+        akt["consumption"]["targets"].append({"type": "spellSlots", "value": "1", "target": str(a["pozice"]),
+                                              "scaling": {"mode": "level", "formula": ""}})
+        akt["consumption"]["scaling"] = {"allowed": True, "max": ""}
     if a.get("pouziti"):  # vlastní počet použití aktivity, např. "1/lr"
         mx, ob = str(a["pouziti"]).rsplit("/", 1)
         akt["uses"] = {"spent": 0, "recovery": [{"period": OBNOVA[ob], "type": "recoverAll"}], "max": mx}
+    if a.get("trvani"):
+        akt["duration"]["value"], akt["duration"]["units"] = a["trvani"]
     if a.get("sablona"):
         s = a["sablona"]
         akt["target"]["template"] = {"count": "", "contiguous": False, "type": s["typ"], "size": str(s["velikost"]),
@@ -94,6 +114,16 @@ def aktivita(seed, a, idx, ma_pouziti, efekty_id):
     parts = [cast_zasahu(*d) for d in ([a["dmg"]] if a.get("dmg") and isinstance(a["dmg"][0], str) else a.get("dmg", []))]
     if typ == "heal":
         akt["healing"] = cast_zasahu(a["heal"], a.get("htyp", "healing"))
+        if a.get("heal_stupen"):  # kostky navíc za každý další Stupeň Pozice
+            akt["healing"]["scaling"] = {"mode": "whole", "number": a["heal_stupen"], "formula": ""}
+    elif typ == "transform":  # proměna: podoby podle NB (výběr z kompendií), nebo konkrétní tvorové (uuid)
+        akt["visibility"]["identifier"] = a.get("povolani", "")
+        akt["transform"] = {"customize": False, "formless": False, "preset": "wildshape",
+                            "mode": "" if a["podoby"][0].get("uuid") else "cr"}
+        akt["profiles"] = [{"_id": foundry_id(f"{seed}-podoba-{i}"), "name": x["n"], "cr": x.get("nb", ""), "sizes": [],
+                            "types": [] if x.get("uuid") else ["beast"], "movement": x.get("bez", []),
+                            "level": {"min": x.get("min"), "max": x.get("max")}, "uuid": x.get("uuid")}
+                           for i, x in enumerate(a["podoby"])]
     elif typ == "save":
         dc = str(a.get("dc", "spellcasting"))
         akt["save"] = {"ability": [a["save"]] if isinstance(a["save"], str) else list(a["save"]),
@@ -116,7 +146,9 @@ def popis(d, urovne, kotva, extra=""):
         out += extra
     if ur:
         out += f"<p><em>Úroveň: {ur}</em></p>"
-    out += f"<p><em>Plné znění: <a href=\"{SRD}#{kotva}\" target=\"_blank\">SRD Jeskyní a draků – Povolání</a>.</em></p>"
+    odkaz = zdroj["odkaz"] + (f"#{kotva}" if kotva or zdroj is ZDROJE["jad"] else "")
+    out += (f"<p><em>Plné znění: <a href=\"{odkaz}\" target=\"_blank\">{zdroj['text']}</a>."
+            f"{zdroj.get('dodatek', '')}</em></p>")
     return out
 
 
@@ -149,7 +181,7 @@ def schopnost(s, pozadavek, kotva, slozka, ikona=IKONY["feat"]):
         "_id": iid, "name": s["n"], "type": "feat", "img": s.get("ikona", ikona), "folder": slozka, "sort": min(s.get("u") or [0]) * 1000,
         "ownership": {"default": 0}, "effects": efekty,
         "system": {"description": {"value": popis(s.get("d", ""), s.get("u", []), kotva, extra), "chat": ""},
-                   "source": {"custom": "", "book": "Jeskyně a draci", "page": "", "license": LICENCE, "rules": "2014"},
+                   "source": zdroj_polozky(),
                    "uses": uses, "type": {"value": "class", "subtype": ""},
                    "requirements": f"{pozadavek} {min(s['u'])}" if s.get("u") else pozadavek, "properties": [],
                    "activities": akt, "enchant": {}, "prerequisites": {"level": None}, "identifier": slug(s["k"]),
@@ -226,6 +258,8 @@ ZNAMA_KOUZLA = {
     "wizard": {"triky": {1: 3, 4: 4, 10: 5}, "kniha": {1: 6, **{u: 2 for u in range(2, 21)}}},
     "cleric": {"triky": {1: 3, 4: 4, 10: 5}},
     "druid": {"triky": {1: 2, 4: 3, 10: 4}},
+    "ranger": {"kouzla": {2: 2, 3: 3, 5: 4, 7: 5, 9: 6, 11: 7, 13: 8, 15: 9, 17: 10, 19: 11},
+               "vymena_kazdou_uroven": True},
     "theurg": _TRETINOVY, "chodec": _TRETINOVY, "chramovy-rytir": _TRETINOVY, "svatokupec": _TRETINOVY,
     "rad-zaprodancu": _TRETINOVY,
 }
@@ -248,11 +282,15 @@ def volby_kouzel(seed, klic, seznam, vlastnost):
         return {}
     adv = {}
 
+    # výměna kouzla i na Úrovních, kde nové nepřibývá
+    jen_vymena = {str(u): {"count": None, "replacement": True} for u in range(min(t["kouzla"]) + 1, 21)
+                  if u not in t["kouzla"]} if t.get("vymena_kazdou_uroven") else {}
+
     def pridej(nazev, pocty, stupen, vymena, pripraveno):
         aid = foundry_id(f"{seed}-{nazev}")
         adv[aid] = {"_id": aid, "type": "ItemChoice", "level": 0, "title": nazev, "hint": "", "flags": {},
-                    "configuration": {"choices": {str(u): {"count": c, "replacement": bool(vymena and u > min(pocty))}
-                                                  for u, c in pocty.items()},
+                    "configuration": {"choices": {**{str(u): {"count": c, "replacement": bool(vymena and u > min(pocty))}
+                                                     for u, c in pocty.items()}, **(jen_vymena if vymena else {})},
                                       "allowDrops": True, "type": "spell", "pool": [],
                                       "spell": {"ability": [vlastnost], "uses": {"max": "", "per": "", "requireSlot": False},
                                                 "method": "spell", "prepared": pripraveno},
@@ -275,6 +313,7 @@ def kouzleni(k):
 
 
 def main():
+    global zdroj
     soubory = sorted(glob.glob(os.path.join(KOREN, "data/povolani/*.yml")))
     kouzla = kouzla_podle_nazvu()
     slozky = {}
@@ -295,6 +334,7 @@ def main():
     for f in soubory:
         p = yaml.safe_load(open(f, encoding="utf-8"))
         cid = p["identifikator"]
+        zdroj = ZDROJE[p.get("zdroj", "jad")]
         sv = vyb.get(os.path.basename(f)[:-4], {})
         f_sch = slozka(f"Schopnosti – {p['nazev']}")
         ids = {}
@@ -327,6 +367,16 @@ def main():
         a["level"] = 1
         a["classRestriction"] = "primary"
         adv[aid] = a
+        if dv.get("vicepovolani"):  # počet dovedností při vícepovolání
+            aid, a = adv_trait(f"{cid}-dovednosti-vicepovolani", "Dovednosti", [], [{"pocet": dv["vicepovolani"], "z": z}])
+            a["level"] = 1
+            a["classRestriction"] = "secondary"
+            adv[aid] = a
+        for v in p.get("zdatnosti_urovne", []):  # volba Zdatnosti (např. jazyka) na více Úrovních
+            for lvl in v["urovne"]:
+                aid, a = adv_trait(f"{cid}-{slug(v['nazev'])}-{lvl}", v["nazev"], [], [{"pocet": v["pocet"], "z": v["z"]}],
+                                   uroven=lvl)
+                adv[aid] = a
         for sid, s in (p.get("skaly") or {}).items():
             aid, a = skala(f"{cid}-skala-{sid}", sid, s)
             adv[aid] = a
@@ -348,7 +398,7 @@ def main():
             "_id": cls_id, "name": p["nazev"], "type": "class", "img": p.get("ikona", IKONY["class"]), "folder": f_pov, "sort": 0,
             "ownership": {"default": 0}, "effects": [],
             "system": {"description": {"value": popis(p["popis"], [], p.get("kotva", "")) + tab, "chat": ""},
-                       "source": {"custom": "", "book": "Jeskyně a draci", "page": "", "license": LICENCE, "rules": "2014"},
+                       "source": zdroj_polozky(),
                        "identifier": cid, "levels": 1, "hd": {"denomination": p["kostka"], "spent": 0, "additional": ""},
                        "hitDice": p["kostka"], "hitDiceUsed": 0, "advancement": adv,
                        "spellcasting": kouzleni(p.get("kouzleni")), "startingEquipment": startovni(f"povolani-{cid}", sv.get("vybaveni"), chyby),
@@ -359,6 +409,7 @@ def main():
         # obory
         f_ob = slozka(f"Obory – {p['nazev']}")
         for oid, o in (p.get("obory") or {}).items():
+            zdroj = ZDROJE[o.get("zdroj", p.get("zdroj", "jad"))]
             oids = {}
             for s in o.get("schopnosti", []):
                 it = schopnost(s, o["nazev"], o.get("kotva", ""), f_ob)
@@ -375,8 +426,9 @@ def main():
                         chyby.append(f"{o['nazev']}: kouzlo „{n}“ nenalezeno")
                 if uu:
                     aid, a = adv_grant(f"{oid}-kouzla-{i}", uu, o.get("kouzla_nazev", "Kouzla oboru"), blok["uroven"],
-                                       {"ability": [], "uses": {"max": "", "per": "", "requireSlot": False},
-                                        "method": "spell", "prepared": 2})
+                                       {"ability": [blok["vlastnost"]] if blok.get("vlastnost") else [],
+                                        "uses": {"max": "", "per": "", "requireSlot": False},
+                                        "method": blok.get("zpusob", "spell"), "prepared": 2})
                     oadv[aid] = a
             oadv.update(volby(f"{oid}-volba", o.get("volby", []), oids, kouzla, chyby))
             oadv.update(volby_kouzel(f"{oid}-znama", slug(oid), f"subclass:{slug(oid)}",
@@ -389,7 +441,7 @@ def main():
                 "_id": sub_id, "name": o["nazev"], "type": "subclass", "img": o.get("ikona", IKONY["subclass"]), "folder": f_ob,
                 "sort": 0, "ownership": {"default": 0}, "effects": [],
                 "system": {"description": {"value": popis(o["popis"], [], o.get("kotva", "")), "chat": ""},
-                           "source": {"custom": "", "book": "Jeskyně a draci", "page": "", "license": LICENCE, "rules": "2014"},
+                           "source": zdroj_polozky(),
                            "identifier": slug(oid), "classIdentifier": cid, "advancement": oadv,
                            "spellcasting": kouzleni(o.get("kouzleni"))},
                 "flags": {MODUL: {"obor": oid}}, "_stats": stats(), "_key": f"!items!{sub_id}"})

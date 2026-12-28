@@ -1,0 +1,1117 @@
+{
+  "_id": "L9U9Hu2f4TtunOOg",
+  "name": "Hraničář",
+  "type": "class",
+  "img": "icons/weapons/bows/shortbow-recurve-yellow.webp",
+  "folder": "O2EJ5fZne00vb5ch",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Lovec a stopař z okraje civilizace, který proti hrozbám divočiny spojuje bojový výcvik s přírodní magií. V základní příručce JaD není, pravidla ho ale jako povolání z 5E umožňují použít.</p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/hranicar.html\" target=\"_blank\">český SRD na d20.cz</a>. Mechanika podle SRD 5.1 (Wizards of the Coast, CC-BY-4.0).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "SRD 5.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "identifier": "ranger",
+    "levels": 1,
+    "hd": {
+      "denomination": "d10",
+      "spent": 0,
+      "additional": ""
+    },
+    "hitDice": "d10",
+    "hitDiceUsed": 0,
+    "advancement": {
+      "iOnCnzvJvVkgj6rz": {
+        "_id": "iOnCnzvJvVkgj6rz",
+        "type": "HitPoints",
+        "level": 0,
+        "title": "Body výdrže",
+        "hint": "",
+        "flags": {},
+        "configuration": {},
+        "value": {}
+      },
+      "7lgYxErZJsdtRCPQ": {
+        "_id": "7lgYxErZJsdtRCPQ",
+        "type": "Trait",
+        "level": 1,
+        "title": "Zbroje",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "armor:lgt",
+            "armor:med",
+            "armor:shl"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      "N7qVRvKVtoyvtLU8": {
+        "_id": "N7qVRvKVtoyvtLU8",
+        "type": "Trait",
+        "level": 1,
+        "title": "Zbraně",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "weapon:sim",
+            "weapon:mar"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      "pb7gjrXqBShHgF9S": {
+        "_id": "pb7gjrXqBShHgF9S",
+        "type": "Trait",
+        "level": 1,
+        "title": "Záchranné hody",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [
+            "saves:str",
+            "saves:dex"
+          ],
+          "choices": []
+        },
+        "value": {
+          "chosen": []
+        },
+        "classRestriction": "primary"
+      },
+      "riKd59TSkFtHOUY4": {
+        "_id": "riKd59TSkFtHOUY4",
+        "type": "Trait",
+        "level": 1,
+        "title": "Dovednosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 3,
+              "pool": [
+                "skills:ath",
+                "skills:ste",
+                "skills:sur",
+                "skills:ani",
+                "skills:inv",
+                "skills:nat",
+                "skills:ins",
+                "skills:prc"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "classRestriction": "primary"
+      },
+      "Iu4c4k1oXES90tzS": {
+        "_id": "Iu4c4k1oXES90tzS",
+        "type": "Trait",
+        "level": 1,
+        "title": "Dovednosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "skills:ath",
+                "skills:ste",
+                "skills:sur",
+                "skills:ani",
+                "skills:inv",
+                "skills:nat",
+                "skills:ins",
+                "skills:prc"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        },
+        "classRestriction": "secondary"
+      },
+      "MSYNiBkCn4VBGoaZ": {
+        "_id": "MSYNiBkCn4VBGoaZ",
+        "type": "Trait",
+        "level": 1,
+        "title": "Jazyk úhlavního nepřítele",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      "SPpZE9PYnLxrOPSK": {
+        "_id": "SPpZE9PYnLxrOPSK",
+        "type": "Trait",
+        "level": 6,
+        "title": "Jazyk úhlavního nepřítele",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      "ecpxgXN7Mv13IfeW": {
+        "_id": "ecpxgXN7Mv13IfeW",
+        "type": "Trait",
+        "level": 14,
+        "title": "Jazyk úhlavního nepřítele",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "mode": "default",
+          "allowReplacements": false,
+          "grants": [],
+          "choices": [
+            {
+              "count": 1,
+              "pool": [
+                "languages:*"
+              ]
+            }
+          ]
+        },
+        "value": {
+          "chosen": []
+        }
+      },
+      "XnCwx3JElWjbE1AL": {
+        "_id": "XnCwx3JElWjbE1AL",
+        "type": "AbilityScoreImprovement",
+        "level": 4,
+        "title": "Zvýšení Hodnot vlastností",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {}
+      },
+      "jSvXetsjreDraQdP": {
+        "_id": "jSvXetsjreDraQdP",
+        "type": "AbilityScoreImprovement",
+        "level": 8,
+        "title": "Zvýšení Hodnot vlastností",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {}
+      },
+      "9ANe60JbhEQQzbZ3": {
+        "_id": "9ANe60JbhEQQzbZ3",
+        "type": "AbilityScoreImprovement",
+        "level": 12,
+        "title": "Zvýšení Hodnot vlastností",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {}
+      },
+      "y3sXzF74F53iE66n": {
+        "_id": "y3sXzF74F53iE66n",
+        "type": "AbilityScoreImprovement",
+        "level": 16,
+        "title": "Zvýšení Hodnot vlastností",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {}
+      },
+      "hYSWXYVXBNRUcH6r": {
+        "_id": "hYSWXYVXBNRUcH6r",
+        "type": "AbilityScoreImprovement",
+        "level": 19,
+        "title": "Zvýšení Hodnot vlastností",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "points": 2,
+          "fixed": {
+            "str": 0,
+            "dex": 0,
+            "con": 0,
+            "int": 0,
+            "wis": 0,
+            "cha": 0
+          },
+          "cap": 2,
+          "locked": [],
+          "recommendation": null
+        },
+        "value": {}
+      },
+      "PF8sZtmkvW7JE9kj": {
+        "_id": "PF8sZtmkvW7JE9kj",
+        "type": "Subclass",
+        "level": 3,
+        "title": "Hraničářský archetyp",
+        "hint": "",
+        "flags": {},
+        "configuration": {},
+        "value": {}
+      },
+      "EzfM31u2NLPHWSDI": {
+        "_id": "EzfM31u2NLPHWSDI",
+        "type": "ItemGrant",
+        "level": 1,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.T28bQfHCpDm3KI8R",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.9co3aNMpYW7wZVvL",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "eKBnT9uc66NUtZ5S": {
+        "_id": "eKBnT9uc66NUtZ5S",
+        "type": "ItemGrant",
+        "level": 2,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.cdanxQMgPIjwhHE2",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.DT6uIBJnizS7H9aU",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "CkjU8CmHKLMc078S": {
+        "_id": "CkjU8CmHKLMc078S",
+        "type": "ItemGrant",
+        "level": 3,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.dXEiY2v6pW6MFkMB",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "vJPSTT5LUGBr2GO8": {
+        "_id": "vJPSTT5LUGBr2GO8",
+        "type": "ItemGrant",
+        "level": 5,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.CQUPN5BP4GAT6N99",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "HbHyX7sBsQuFTxYZ": {
+        "_id": "HbHyX7sBsQuFTxYZ",
+        "type": "ItemGrant",
+        "level": 8,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.gK2XLK28RoZzzWcp",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "gER3k5y5d1pVyVs1": {
+        "_id": "gER3k5y5d1pVyVs1",
+        "type": "ItemGrant",
+        "level": 10,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.Uv2Dv5H4xgKAgeK3",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "HD7RHTlMAGsk4cX0": {
+        "_id": "HD7RHTlMAGsk4cX0",
+        "type": "ItemGrant",
+        "level": 14,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.7d9J6ZloZwMULJ2J",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "rwR0IqhN21qqDrsj": {
+        "_id": "rwR0IqhN21qqDrsj",
+        "type": "ItemGrant",
+        "level": 18,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.08TwS1RgKH7qVuTT",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "ucKWQmM67DmclVhE": {
+        "_id": "ucKWQmM67DmclVhE",
+        "type": "ItemGrant",
+        "level": 20,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.NyXo2UY5Sw0ORZLR",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "uEKzxoHxnWEnQYdX": {
+        "_id": "uEKzxoHxnWEnQYdX",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Úhlavní nepřítel",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "1": {
+              "count": 1,
+              "replacement": false
+            },
+            "6": {
+              "count": 1,
+              "replacement": false
+            },
+            "14": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.NW8R2zOin0ZrcALx"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.xKZBHNVrOpLifwzc"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.tJ2GKZkm8QsPmCLN"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.Ikfn1vhZNBF2ZO41"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.SRs6XSmQ9BHEtRLJ"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.d8BZ9L5gaJXrA70D"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.EOD7OtAHDNPGiNbP"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.SlGhWRTHytmL424V"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.oIuEbyOLekfM70lU"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.KbXix3wV83K8qJa6"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.wP4jJRd1nh37vbXe"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.YYZXFWUwaMTf0gBu"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.1i8XE9PXMXNH5Xk3"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.lpNllUyqjvJ5QrGt"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "giZS9BI3LI86oSRr": {
+        "_id": "giZS9BI3LI86oSRr",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Oblíbený terén",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "1": {
+              "count": 1,
+              "replacement": false
+            },
+            "6": {
+              "count": 1,
+              "replacement": false
+            },
+            "10": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.JrU4jmjZFGnNrT7m"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.NFMrmsYyI17jaoo0"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.p67cwBHZA4UQ2wXN"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.DhXcBXdeGH6JUXJv"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.49PfDCjuPjICpHyx"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.Qp2ELoGhUsapQD9V"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.z9Vkr7pDiG4PvFp4"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.KjPheZKrRkmmSEQO"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "SmcqgKJ17b1ND6Ep": {
+        "_id": "SmcqgKJ17b1ND6Ep",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Bojový styl",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "2": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.OTX7l6OTCspiPvjZ"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.lJkugO8DWVSPdDzi"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.0GJeQ1b2wjBE9dnS"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.45shVl2MZcmAdTyn"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "ydEyFd06h1wdy71n": {
+        "_id": "ydEyFd06h1wdy71n",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Známá kouzla",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "2": {
+              "count": 2,
+              "replacement": false
+            },
+            "3": {
+              "count": 1,
+              "replacement": true
+            },
+            "5": {
+              "count": 1,
+              "replacement": true
+            },
+            "7": {
+              "count": 1,
+              "replacement": true
+            },
+            "9": {
+              "count": 1,
+              "replacement": true
+            },
+            "11": {
+              "count": 1,
+              "replacement": true
+            },
+            "13": {
+              "count": 1,
+              "replacement": true
+            },
+            "15": {
+              "count": 1,
+              "replacement": true
+            },
+            "17": {
+              "count": 1,
+              "replacement": true
+            },
+            "19": {
+              "count": 1,
+              "replacement": true
+            },
+            "4": {
+              "count": null,
+              "replacement": true
+            },
+            "6": {
+              "count": null,
+              "replacement": true
+            },
+            "8": {
+              "count": null,
+              "replacement": true
+            },
+            "10": {
+              "count": null,
+              "replacement": true
+            },
+            "12": {
+              "count": null,
+              "replacement": true
+            },
+            "14": {
+              "count": null,
+              "replacement": true
+            },
+            "16": {
+              "count": null,
+              "replacement": true
+            },
+            "18": {
+              "count": null,
+              "replacement": true
+            },
+            "20": {
+              "count": null,
+              "replacement": true
+            }
+          },
+          "allowDrops": true,
+          "type": "spell",
+          "pool": [],
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "spell",
+            "prepared": 1
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "availableNoCantrips",
+            "list": [
+              "class:ranger"
+            ]
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      }
+    },
+    "spellcasting": {
+      "progression": "half",
+      "ability": "wis",
+      "preparation": {
+        "formula": ""
+      }
+    },
+    "startingEquipment": [
+      {
+        "_id": "4XPdP9AhJKiu7yJU",
+        "group": "",
+        "sort": 100000,
+        "type": "AND",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "6njq65TXDJb4JuOY",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 200000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "R2yUB5C4AjT8TNKS",
+        "group": "6njq65TXDJb4JuOY",
+        "sort": 300000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.JIBbMF7YVwjzoE1F",
+        "count": null
+      },
+      {
+        "_id": "L1ckOEOeFOcTB9y8",
+        "group": "6njq65TXDJb4JuOY",
+        "sort": 400000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.lzLUH4Du6ml7S3ZG",
+        "count": null
+      },
+      {
+        "_id": "iInTvQH0RbnJKMdX",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 500000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "mLxSq0b93pFDjukz",
+        "group": "iInTvQH0RbnJKMdX",
+        "sort": 600000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.4dsj5AgfWRouVrVe",
+        "count": 2
+      },
+      {
+        "_id": "4xYjag4AOsW9QLh8",
+        "group": "iInTvQH0RbnJKMdX",
+        "sort": 700000,
+        "type": "AND",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "Q4EvsOpujjR2AWkF",
+        "group": "4xYjag4AOsW9QLh8",
+        "sort": 800000,
+        "type": "weapon",
+        "requiresProficiency": false,
+        "key": "simpleM",
+        "count": null
+      },
+      {
+        "_id": "U10eeDhC9y4mXfis",
+        "group": "4xYjag4AOsW9QLh8",
+        "sort": 900000,
+        "type": "weapon",
+        "requiresProficiency": false,
+        "key": "simpleM",
+        "count": null
+      },
+      {
+        "_id": "a7uKBtVrBxEIJ7RA",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 1000000,
+        "type": "OR",
+        "requiresProficiency": false
+      },
+      {
+        "_id": "tB1RcUoRK5Hcm6dD",
+        "group": "a7uKBtVrBxEIJ7RA",
+        "sort": 1100000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.P7TNNgXtPGSULEDJ",
+        "count": null
+      },
+      {
+        "_id": "Bl8J86EXwWyRRjqo",
+        "group": "a7uKBtVrBxEIJ7RA",
+        "sort": 1200000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.LcNmi3qssEyYP7JZ",
+        "count": null
+      },
+      {
+        "_id": "TE0RoBb67d7EwULb",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 1300000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.WnCxkBhUGEMjBLoJ",
+        "count": null
+      },
+      {
+        "_id": "JBhT1iatSt4a0EU5",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 1400000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.FcDuUtkSGX2c0ryF",
+        "count": null
+      },
+      {
+        "_id": "yuz1BzhP0eWE9nGf",
+        "group": "4XPdP9AhJKiu7yJU",
+        "sort": 1500000,
+        "type": "linked",
+        "requiresProficiency": false,
+        "key": "Compendium.jeskyne-a-draci.predmety.Item.qsl3ICCT1bgmnCzX",
+        "count": null
+      }
+    ],
+    "wealth": "5d4 * 10",
+    "primaryAbility": {
+      "value": [
+        "dex",
+        "wis"
+      ],
+      "all": true
+    }
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": "ranger"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!L9U9Hu2f4TtunOOg"
+}

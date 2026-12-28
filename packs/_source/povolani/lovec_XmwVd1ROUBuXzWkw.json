@@ -1,0 +1,356 @@
+{
+  "_id": "XmwVd1ROUBuXzWkw",
+  "name": "Lovec",
+  "type": "subclass",
+  "img": "icons/sundries/books/book-symbol-triangle-silver-blue.webp",
+  "folder": "RJLbhRqWjPAXmzSd",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Hraničář, který stojí mezi civilizací a hrůzami divočiny a cvičí se v boji s jejími hrozbami – od zlobrů a orčích hord po obry a draky.</p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/hranicar.html\" target=\"_blank\">český SRD na d20.cz</a>. Mechanika podle SRD 5.1 (Wizards of the Coast, CC-BY-4.0).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "SRD 5.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "identifier": "lovec",
+    "classIdentifier": "ranger",
+    "advancement": {
+      "iOaWHBbNHPND9Woa": {
+        "_id": "iOaWHBbNHPND9Woa",
+        "type": "ItemGrant",
+        "level": 3,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.COUulrqLLwaCFdks",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "WKVpSfcZba5BbMiF": {
+        "_id": "WKVpSfcZba5BbMiF",
+        "type": "ItemGrant",
+        "level": 7,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.px5Z5X6xkWy3aBG5",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "T15TlS9Esqw6nmAZ": {
+        "_id": "T15TlS9Esqw6nmAZ",
+        "type": "ItemGrant",
+        "level": 11,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.9jcxjiqq4PWWSv8I",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "L0i6SHAyeaSHqaYp": {
+        "_id": "L0i6SHAyeaSHqaYp",
+        "type": "ItemGrant",
+        "level": 15,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.lESny4jMwXEgUzAW",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "JcR76hK1OcsK11de": {
+        "_id": "JcR76hK1OcsK11de",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Lovcovo zaměření",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "3": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.JjNQ8dldasoWWGMh"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.vM8S3wk6SqPJXggN"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.xgiV98xwqsiBkALG"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "dNnV0nj4mTkyXBbN": {
+        "_id": "dNnV0nj4mTkyXBbN",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Obranná taktika",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "7": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.XotNuwQLQVZoAhgb"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.DbB2niVFu7w5uPwU"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.L5QLDIsDHzcTpzDk"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "FgyLHPwLpcNtSlMV": {
+        "_id": "FgyLHPwLpcNtSlMV",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Vícenásobný útok",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "11": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.xgfoLqFm8LywY2xx"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.x4ivlevPglinW62Q"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      },
+      "qECdOM3ciVEcSH1X": {
+        "_id": "qECdOM3ciVEcSH1X",
+        "type": "ItemChoice",
+        "level": 0,
+        "title": "Mimořádná lovcova obrana",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "choices": {
+            "15": {
+              "count": 1,
+              "replacement": false
+            }
+          },
+          "allowDrops": true,
+          "type": "feat",
+          "pool": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.hRLCPHVaiODKGXAT"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.NCEyI1z7KLvKmnxZ"
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.xo9OIW3vqu2YIGKH"
+            }
+          ],
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          },
+          "restriction": {
+            "type": "",
+            "subtype": "",
+            "level": "",
+            "list": []
+          }
+        },
+        "value": {
+          "added": {},
+          "replaced": {}
+        }
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    }
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "obor": "lovec"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XmwVd1ROUBuXzWkw"
+}

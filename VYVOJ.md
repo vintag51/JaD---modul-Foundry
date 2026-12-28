@@ -44,6 +44,8 @@ GitHub Action `.github/workflows/release.yml` při vydání vše vygeneruje, ses
 | `data/zazemi.yml`, `data/vybaveni-startovni.yml` | `tools/generuj_zazemi.py` | JaD – Zázemí a odbornosti |
 | `data/predmety.yml`, `data/kouzelne-predmety.yml`, `data/preklady-predmetu.yml` | `tools/generuj_predmety.py` | JaD – Předměty a vybavení |
 
+Povolání mimo příručku JaD (Hraničář) má v yml `zdroj: srd51` – popisy pak odkazují na český SRD a uvádějí CC-BY-4.0.
+
 Pořadí spouštění: kouzla → předměty → rasy → povolání → zázemí (povolání a zázemí odkazují na předměty).
 
 ### Deník JaD a nosnost

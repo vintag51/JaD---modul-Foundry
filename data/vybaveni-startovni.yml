@@ -60,6 +60,15 @@ povolani:
       - Průzkumníkův balíček
       - Kožená zbroj
       - {ohnisko: druidic}
+  hranicar:
+    bohatstvi: 5d4 * 10
+    vybaveni:
+      - [or, Šupinová zbroj, Kožená zbroj]
+      - [or, 2x Krátký meč, [and, {zbran: simpleM}, {zbran: simpleM}]]
+      - [or, Jeskyňářův balíček, Průzkumníkův balíček]
+      - Dlouhý luk
+      - Toulec
+      - Šípy
   klerik:
     bohatstvi: 5d4 * 10
     vybaveni:
