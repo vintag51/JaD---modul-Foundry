@@ -1,0 +1,197 @@
+{
+  "_id": "TtLj23HM43x7sP9b",
+  "name": "Kruh měsíce",
+  "type": "subclass",
+  "img": "icons/sundries/books/book-symbol-triangle-silver-blue.webp",
+  "folder": "8NNMtIuAFKJDi26I",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Samotářští strážci hluboké divočiny, kteří ovládli Zvířecí podobu natolik, že se v ní vrhají přímo do boje.</p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/druid.html\" target=\"_blank\">český SRD na d20.cz</a>. Obor z Příručky hráče 5E; vlastní shrnutí.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Příručka hráče (5E)",
+      "page": "",
+      "license": "",
+      "rules": "2014"
+    },
+    "identifier": "kruh-mesice",
+    "classIdentifier": "druid",
+    "advancement": {
+      "VQrgqGrVHzRRDsri": {
+        "_id": "VQrgqGrVHzRRDsri",
+        "type": "ItemGrant",
+        "level": 2,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.i06AJJWngJGW29fg",
+              "optional": false
+            },
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.Ku1iiCVIjP29rmBS",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "lM4KlhlQcjmCS1Iz": {
+        "_id": "lM4KlhlQcjmCS1Iz",
+        "type": "ItemGrant",
+        "level": 6,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.1qc5yah9JBFt2AnF",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "pLzq1FfXw5biwPhw": {
+        "_id": "pLzq1FfXw5biwPhw",
+        "type": "ItemGrant",
+        "level": 10,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.69NFHZ3agtEJDJcC",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "0aeGULYPYt4wwgtT": {
+        "_id": "0aeGULYPYt4wwgtT",
+        "type": "ItemGrant",
+        "level": 14,
+        "title": "Schopnosti",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.povolani.Item.4Rzi1ei45dcFsXUt",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "innate",
+            "prepared": 0
+          }
+        },
+        "value": {}
+      },
+      "DE7GboCOJW85fch0": {
+        "_id": "DE7GboCOJW85fch0",
+        "type": "ItemGrant",
+        "level": 14,
+        "title": "Kouzla oboru",
+        "hint": "",
+        "flags": {},
+        "configuration": {
+          "items": [
+            {
+              "uuid": "Compendium.jeskyne-a-draci.kouzla.Item.nXhxx6qL5kADXnCa",
+              "optional": false
+            }
+          ],
+          "optional": false,
+          "spell": {
+            "ability": [
+              "wis"
+            ],
+            "uses": {
+              "max": "",
+              "per": "",
+              "requireSlot": false
+            },
+            "method": "atwill",
+            "prepared": 2
+          }
+        },
+        "value": {}
+      }
+    },
+    "spellcasting": {
+      "progression": "none",
+      "ability": "",
+      "preparation": {}
+    }
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "obor": "kruh-mesice"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!TtLj23HM43x7sP9b"
+}

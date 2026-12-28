@@ -1,12 +1,13 @@
 # Změny
 
-## 0.9.0 – Hraničář
+## 0.9.0 – Hraničář a Kruh měsíce
 
 - **Nové povolání Hraničář** (Ranger z 5E) s oborem **Lovec** a postupem do 20. Úrovně. V základní příručce JaD není, mechanika je proto podle SRD 5.1.
 - **Kouzla Hraničáře** – 39 kouzel z kompendia JaD včetně Bájného lučištníka a Kořenů omotání se nabízí při postupu na Úroveň; jedno známé kouzlo jde při každém postupu vyměnit.
 - **Úhlavní nepřítel a Oblíbený terén** se vybírají při postupu a zůstanou na postavě jako schopnosti; jazyk nepřítele se nabídne také.
 - **Pravěká ostražitost** spotřebuje Pozici kouzel, maskování a obrana před vícenásobnými útoky mají efekty.
 - Počáteční vybavení Hraničáře.
+- **Druid: Kruh měsíce** z 5E – proměna bonusovou akcí s výběrem zvířete podle Nebezpečnosti a Úrovně, léčení za Pozice kouzel, podoby elementálů a libovolné sesílání Změň svůj tvar.
 
 ## 0.8.1
 
