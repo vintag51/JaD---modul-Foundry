@@ -1,0 +1,60 @@
+{
+  "_id": "Ku1iiCVIjP29rmBS",
+  "name": "Kruhové podoby",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+  "folder": "8NNMtIuAFKJDi26I",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Zvířecí podobou se proměníš i ve zvíře s Nebezpečností 1, od 6. Úrovně s Nebezpečností nejvýš třetiny tvé Úrovně druida (dolů). Omezení létání a plavání podle Úrovně platí dál. Podobu vybereš tlačítkem u Bojové Zvířecí podoby.</p><p><em>Úroveň: 2., 6.</em></p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/druid.html\" target=\"_blank\">český SRD na d20.cz</a>. Obor z Příručky hráče 5E; vlastní shrnutí.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Příručka hráče (5E)",
+      "page": "",
+      "license": "",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Kruh měsíce 2",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "prerequisites": {
+      "level": null
+    },
+    "identifier": "kruhove-podoby",
+    "advancement": {}
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Ku1iiCVIjP29rmBS"
+}

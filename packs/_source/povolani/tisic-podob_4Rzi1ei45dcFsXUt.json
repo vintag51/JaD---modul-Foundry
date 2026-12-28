@@ -1,0 +1,60 @@
+{
+  "_id": "4Rzi1ei45dcFsXUt",
+  "name": "Tisíc podob",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+  "folder": "8NNMtIuAFKJDi26I",
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Kouzlo Změň svůj tvar můžeš sesílat libovolně často bez Pozice.</p><p><em>Úroveň: 14.</em></p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/druid.html\" target=\"_blank\">český SRD na d20.cz</a>. Obor z Příručky hráče 5E; vlastní shrnutí.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Příručka hráče (5E)",
+      "page": "",
+      "license": "",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Kruh měsíce 14",
+    "properties": [],
+    "activities": {},
+    "enchant": {},
+    "prerequisites": {
+      "level": null
+    },
+    "identifier": "tisic-podob",
+    "advancement": {}
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4Rzi1ei45dcFsXUt"
+}

@@ -62,6 +62,28 @@ reg = json.load(open(os.path.join(KOREN, "data/kompendium/registr.json"), encodi
 if len(reg["seznamyKouzel"]) != len(j["pages"]) or any(s["_id"] not in " ".join(reg["seznamyKouzel"]) for s in j["pages"]):
     chyby.append("registr.json neodpovídá seznamům kouzel")
 
+# povolání: odkazy v postupu musí vést na existující položky
+pov = {}
+for f in glob.glob(os.path.join(KOREN, "packs/_source/povolani/[!_]*.json")):
+    d = json.load(open(f, encoding="utf-8"))
+    pov[d["_id"]] = d
+nabizene = set()
+for d in pov.values():
+    for pack, u in re.findall(r"Compendium\.jeskyne-a-draci\.(povolani|kouzla)\.Item\.([A-Za-z0-9]{16})", json.dumps(d["system"].get("advancement", {}))):
+        nabizene.add(u)
+        if u not in (pov if pack == "povolani" else idy):
+            chyby.append(f"povolání {d['name']}: odkaz na neexistující položku {pack}/{u}")
+    efekty = {e["_id"] for e in d.get("effects", [])}
+    for a in (d["system"].get("activities") or {}).values():
+        if any(e["_id"] not in efekty for e in a.get("effects", [])):
+            chyby.append(f"{d['name']}/{a['name']}: odkaz na chybějící efekt")
+tridy = {d["system"]["identifier"] for d in pov.values() if d["type"] == "class"}
+for d in pov.values():
+    if d["type"] == "subclass" and d["system"]["classIdentifier"] not in tridy:
+        chyby.append(f"obor {d['name']}: neznámé povolání {d['system']['classIdentifier']}")
+    if d["type"] == "feat" and d["_id"] not in nabizene:
+        chyby.append(f"schopnost {d['name']} ({d['system']['requirements']}) není v žádném postupu")
+
 print(f"Kouzel: {len(polozky)}, složek: {len(slozky)}, seznamů: {len(j['pages'])}")
 for c in chyby:
     print("  !", c)

@@ -1,0 +1,198 @@
+{
+  "_id": "69NFHZ3agtEJDJcC",
+  "name": "Živelná Zvířecí podoba",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+  "folder": "8NNMtIuAFKJDi26I",
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": {
+      "value": "<p>Za dvě použití Zvířecí podoby najednou se proměníš v ohnivého, vodního, vzdušného nebo zemního elementála.</p><p><em>Úroveň: 10.</em></p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/druid.html\" target=\"_blank\">český SRD na d20.cz</a>. Obor z Příručky hráče 5E; vlastní shrnutí.</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "Příručka hráče (5E)",
+      "page": "",
+      "license": "",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Kruh měsíce 10",
+    "properties": [],
+    "activities": {
+      "61lYK61eQQbEAAHM": {
+        "_id": "61lYK61eQQbEAAHM",
+        "type": "transform",
+        "name": "Proměnit se v elementála",
+        "img": "",
+        "sort": 0,
+        "flags": {},
+        "activation": {
+          "type": "bonus",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "2",
+              "target": "zvireci-podoba",
+              "scaling": {}
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "floor(@classes.druid.levels / 2)",
+          "units": "hour",
+          "special": "",
+          "override": false
+        },
+        "effects": [],
+        "range": {
+          "units": "",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          },
+          "identifier": "druid"
+        },
+        "transform": {
+          "customize": false,
+          "formless": false,
+          "preset": "wildshape",
+          "mode": ""
+        },
+        "profiles": [
+          {
+            "_id": "9OmR3UGxrmcPRF43",
+            "name": "Ohnivý elementál",
+            "cr": "",
+            "sizes": [],
+            "types": [],
+            "movement": [],
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "uuid": "Compendium.dnd5e.monsters.Actor.8SMQl75HLjhuSeau"
+          },
+          {
+            "_id": "8qpPhCW2aJRMwxef",
+            "name": "Vodní elementál",
+            "cr": "",
+            "sizes": [],
+            "types": [],
+            "movement": [],
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "uuid": "Compendium.dnd5e.monsters.Actor.namJz755U1EhvEJa"
+          },
+          {
+            "_id": "WXXrh6twqXioWm7p",
+            "name": "Vzdušný elementál",
+            "cr": "",
+            "sizes": [],
+            "types": [],
+            "movement": [],
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "uuid": "Compendium.dnd5e.monsters.Actor.banHjKDMCegbUwYE"
+          },
+          {
+            "_id": "ttiKmc3eHyxIQotL",
+            "name": "Zemní elementál",
+            "cr": "",
+            "sizes": [],
+            "types": [],
+            "movement": [],
+            "level": {
+              "min": null,
+              "max": null
+            },
+            "uuid": "Compendium.dnd5e.monsters.Actor.sApYLZj9PTZ40wJr"
+          }
+        ]
+      }
+    },
+    "enchant": {},
+    "prerequisites": {
+      "level": null
+    },
+    "identifier": "zivelna-zvireci-podoba",
+    "advancement": {}
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!69NFHZ3agtEJDJcC"
+}

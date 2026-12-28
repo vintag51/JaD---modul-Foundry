@@ -59,3 +59,47 @@ obory:
       - {k: prizen-hnevu, n: Přízeň hněvu, u: [6], d: Vidíš skrz mlhu a dým, ignoruješ těžký terén, chlad a žár; jednou mezi Odpočinky to dáš i spojencům., p: 1/sr, akt: [{n: Sdílet přízeň, t: bonus}]}
       - {k: zivlovy-totem, n: Živlový totem, u: [10], d: Ve Zvířecí podobě máš Odolnost vůči zvolenému živlu a tvé fyzické zásahy se mění na tento typ.}
       - {k: pohroma, n: Pohroma, u: [14], d: Jednou za Dlouhý odpočinek akcí vyvoláš kolem sebe přírodní katastrofu (povodeň, zemětřesení…) do 12 sáhů na dobu Soustředění., p: 1/lr, akt: [{n: Pohroma, t: action, sablona: {typ: radius, velikost: 12}}]}
+  # Obor z Příručky hráče 5E (není v JaD ani v SRD 5.1) – jen vlastní shrnutí mechaniky, žádné texty z knihy.
+  kruh-mesice:
+    nazev: Kruh měsíce
+    zdroj: phb
+    popis: Samotářští strážci hluboké divočiny, kteří ovládli Zvířecí podobu natolik, že se v ní vrhají přímo do boje.
+    schopnosti:
+      - k: bojova-zvireci-podoba
+        n: Bojová Zvířecí podoba
+        u: [2]
+        d: "Zvířecí podobu můžeš použít bonusovou akcí. Když jsi proměněný, můžeš bonusovou akcí utratit Pozici kouzel a obnovit si 1k8 Bodů výdrže za každý její Stupeň."
+        akt:
+          - n: Proměnit se
+            t: bonus
+            typ: transform
+            povolani: druid
+            spotreba: [[itemUses, 1, zvireci-podoba]]
+            trvani: ["floor(@classes.druid.levels / 2)", hour]
+            podoby:
+              - {n: "Zvíře do NB 1 (nelétá, neplave)", nb: "1", max: 3, bez: [fly, swim]}
+              - {n: "Zvíře do NB 1 (nelétá)", nb: "1", min: 4, max: 5, bez: [fly]}
+              - {n: "Zvíře do NB rovné třetině Úrovně (nelétá)", nb: "floor(@classes.druid.levels / 3)", min: 6, max: 7, bez: [fly]}
+              - {n: "Zvíře do NB rovné třetině Úrovně", nb: "floor(@classes.druid.levels / 3)", min: 8}
+          - {n: Obnovit Body výdrže, t: bonus, typ: heal, heal: 1d8, heal_stupen: 1, pozice: 1, podminka: Jsi ve Zvířecí podobě}
+      - {k: kruhove-podoby, n: Kruhové podoby, u: [2, 6], d: "Zvířecí podobou se proměníš i ve zvíře s Nebezpečností 1, od 6. Úrovně s Nebezpečností nejvýš třetiny tvé Úrovně druida (dolů). Omezení létání a plavání podle Úrovně platí dál. Podobu vybereš tlačítkem u Bojové Zvířecí podoby."}
+      - {k: prvotni-uder, n: Prvotní úder, u: [6], d: Tvé útoky ve Zvířecí podobě se počítají jako magické při překonávání Odolnosti a imunity vůči nemagickým útokům a zásahům.}
+      - k: zivelna-zvireci-podoba
+        n: Živelná Zvířecí podoba
+        u: [10]
+        d: Za dvě použití Zvířecí podoby najednou se proměníš v ohnivého, vodního, vzdušného nebo zemního elementála.
+        akt:
+          - n: Proměnit se v elementála
+            t: bonus
+            typ: transform
+            povolani: druid
+            spotreba: [[itemUses, 2, zvireci-podoba]]
+            trvani: ["floor(@classes.druid.levels / 2)", hour]
+            podoby:
+              - {n: Ohnivý elementál, uuid: Compendium.dnd5e.monsters.Actor.8SMQl75HLjhuSeau}
+              - {n: Vodní elementál, uuid: Compendium.dnd5e.monsters.Actor.namJz755U1EhvEJa}
+              - {n: Vzdušný elementál, uuid: Compendium.dnd5e.monsters.Actor.banHjKDMCegbUwYE}
+              - {n: Zemní elementál, uuid: Compendium.dnd5e.monsters.Actor.sApYLZj9PTZ40wJr}
+      - {k: tisic-podob, n: Tisíc podob, u: [14], d: Kouzlo Změň svůj tvar můžeš sesílat libovolně často bez Pozice.}
+    kouzla:
+      - {uroven: 14, kouzla: [Změň svůj tvar], zpusob: atwill, vlastnost: wis}

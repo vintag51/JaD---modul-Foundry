@@ -1,0 +1,171 @@
+{
+  "_id": "Uv2Dv5H4xgKAgeK3",
+  "name": "Schování se přímo před zraky",
+  "type": "feat",
+  "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+  "folder": "yJTacDZ0cYrnB4G3",
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [
+    {
+      "_id": "AxfbdQbnJb6Fyx5o",
+      "name": "Zamaskovaný",
+      "img": "icons/skills/melee/weapons-crossed-swords-white-blue.webp",
+      "type": "base",
+      "transfer": false,
+      "disabled": false,
+      "statuses": [],
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.skills.ste.bonuses.check",
+            "value": "+10",
+            "type": "add",
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>Schování se přímo před zraky</p>",
+      "flags": {},
+      "origin": "Compendium.jeskyne-a-draci.povolani.Item.Uv2Dv5H4xgKAgeK3",
+      "_key": "!items.effects!Uv2Dv5H4xgKAgeK3.AxfbdQbnJb6Fyx5o"
+    }
+  ],
+  "system": {
+    "description": {
+      "value": "<p>Za minutu se zamaskuješ blátem, rostlinami či sazemi. Dokud se tiskneš k dost velkému pevnému povrchu, nehýbeš se a nic neděláš, máš +10 k Nenápadnosti. Po pohybu, Akci nebo Reakci se musíš maskovat znovu.</p><p><em>Úroveň: 10.</em></p><p><em>Plné znění: <a href=\"https://dnd5esrd.d20.cz/soupis/hranicar.html\" target=\"_blank\">český SRD na d20.cz</a>. Mechanika podle SRD 5.1 (Wizards of the Coast, CC-BY-4.0).</em></p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "SRD 5.1",
+      "page": "",
+      "license": "CC-BY-4.0",
+      "rules": "2014"
+    },
+    "uses": {
+      "max": "",
+      "spent": 0,
+      "recovery": []
+    },
+    "type": {
+      "value": "class",
+      "subtype": ""
+    },
+    "requirements": "Hraničář 10",
+    "properties": [],
+    "activities": {
+      "ec3CKxMnZUME8Cpk": {
+        "_id": "ec3CKxMnZUME8Cpk",
+        "type": "utility",
+        "name": "Zamaskovat se",
+        "img": "",
+        "sort": 0,
+        "flags": {},
+        "activation": {
+          "type": "minute",
+          "value": null,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": false
+        },
+        "description": {
+          "chatFlavor": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false
+        },
+        "effects": [
+          {
+            "_id": "AxfbdQbnJb6Fyx5o",
+            "level": {
+              "min": null,
+              "max": null
+            }
+          }
+        ],
+        "range": {
+          "units": "",
+          "value": "",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": ""
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "visibility": {
+          "level": {
+            "min": null,
+            "max": null
+          }
+        }
+      }
+    },
+    "enchant": {},
+    "prerequisites": {
+      "level": null
+    },
+    "identifier": "schovani-pred-zraky",
+    "advancement": {}
+  },
+  "flags": {
+    "jeskyne-a-draci": {
+      "povolani": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dnd5e",
+    "systemVersion": "6.0.6",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!Uv2Dv5H4xgKAgeK3"
+}

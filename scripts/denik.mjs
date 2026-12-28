@@ -547,7 +547,7 @@ const AKTIVACE = {
 const TRVANI = { inst: "Okamžité", turn: "tah", round: "kolo", minute: "min.", hour: "hod.", day: "den", month: "měsíc",
   year: "rok", perm: "Trvalé", disp: "Do rozptýlení", spec: "Zvláštní", ureq: "Do spuštění" };
 const POVOLANI_NAZEV = { wizard: "Kouzelník", sorcerer: "Čaroděj", warlock: "Černokněžník", druid: "Druid", cleric: "Klerik",
-  bard: "Bard", alchymista: "Alchymista", fighter: "Bojovník", rogue: "Tulák", "lovec-netvoru": "Lovec netvorů" };
+  bard: "Bard", alchymista: "Alchymista", fighter: "Bojovník", rogue: "Tulák", ranger: "Hraničář", "lovec-netvoru": "Lovec netvorů" };
 
 function cislovka(n, jedna, dve, pet) {
   return n === 1 ? jedna : (n >= 2 && n <= 4) ? dve : pet;
